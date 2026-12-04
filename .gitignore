@@ -1,0 +1,5 @@
+produtor_consumidor
+filosofos
+extras/demo_deadlock
+*.o
+*.out
