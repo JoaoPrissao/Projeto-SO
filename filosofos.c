@@ -3,7 +3,7 @@
  * Exercicio 2: Jantar dos Filosofos com processos
  *
  * Alunos: Joao Vitor Prissao Oliveira e Joao Victor Silva de Lima
- * Video: (colar o link aqui)
+ * Video: https://youtu.be/hSMgGdatXO0
  *
  * Enunciado: 5 filosofos numa mesa redonda, com um garfo entre cada dois. Cada
  * um alterna entre pensar e comer, e para comer precisa dos dois garfos do lado.

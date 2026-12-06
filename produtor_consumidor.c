@@ -3,7 +3,7 @@
  * Exercicio 1: Produtor-Consumidor com processos
  *
  * Alunos: Joao Vitor Prissao Oliveira e Joao Victor Silva de Lima
- * Video: (colar o link aqui)
+ * Video: https://youtu.be/hSMgGdatXO0
  *
  * Enunciado: os produtores e os consumidores sao PROCESSOS que dividem um buffer
  * de tamanho limitado. O produtor nao pode colocar com o buffer cheio, o

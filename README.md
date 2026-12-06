@@ -10,7 +10,7 @@ Os dois problemas da lista do projeto, em C, usando processos (`fork`) no lugar 
 - `extras/demo_deadlock.c`: não vai na entrega. É a versão errada dos filósofos, que trava, só para ver o deadlock.
 - `video/`: roteiro de cada parte do vídeo.
 
-Vídeo: (link quando publicar)
+Vídeo: https://youtu.be/hSMgGdatXO0
 
 ## Como rodar
 
@@ -45,4 +45,4 @@ Nos dois casos, como processos não enxergam a memória um do outro, tudo o que 
 | 1 | João Vitor | abertura, a base (memória compartilhada, semáforo, mutex) e o produtor-consumidor | [video/PARTE_1_Joao_Vitor.md](video/PARTE_1_Joao_Vitor.md) |
 | 2 | João Victor | jantar dos filósofos e o fechamento | [video/PARTE_2_Joao_Victor.md](video/PARTE_2_Joao_Victor.md) |
 
-Cada um grava a sua parte e manda o arquivo para o João Vitor, que junta, edita e publica. Depois o link vai no topo dos dois `.c` (linha 6, `Video:`), aqui e no Moodle.
+Cada um gravou a sua parte, e o João Vitor juntou, editou e publicou. O link está no topo dos dois `.c` (linha 6, `Video:`).
